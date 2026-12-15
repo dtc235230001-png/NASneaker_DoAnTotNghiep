@@ -1,0 +1,595 @@
+[
+  {
+    "id": "Q01",
+    "group": "group1_size_measurement",
+    "message": "Chân mình dài 22.94cm, rộng 8.8cm thì đi sneaker size EU bao nhiêu chuẩn nhất?",
+    "foot_length": 22.94,
+    "foot_width": 8.8,
+    "eval_spec": {
+      "expected_eu": 37,
+      "alt_eu": 38,
+      "wide_foot": false
+    }
+  },
+  {
+    "id": "Q02",
+    "group": "group1_size_measurement",
+    "message": "Mình đo chân dài 25.0cm và ngang 9.6cm, shop tư vấn giúp mình chọn size EU nào?",
+    "foot_length": 25.0,
+    "foot_width": 9.6,
+    "eval_spec": {
+      "expected_eu": 40,
+      "alt_eu": 41,
+      "wide_foot": false
+    }
+  },
+  {
+    "id": "Q03",
+    "group": "group1_size_measurement",
+    "message": "Bàn chân dài 25.3cm, rộng 9.7cm thì chọn size giày bao nhiêu vừa vặn?",
+    "foot_length": 25.3,
+    "foot_width": 9.7,
+    "eval_spec": {
+      "expected_eu": 41,
+      "alt_eu": null,
+      "wide_foot": false
+    }
+  },
+  {
+    "id": "Q04",
+    "group": "group1_size_measurement",
+    "message": "Chân nữ dài 22.2cm, bề ngang 8.3cm nên chọn size mấy?",
+    "foot_length": 22.2,
+    "foot_width": 8.3,
+    "eval_spec": {
+      "expected_eu": 36,
+      "alt_eu": 37,
+      "wide_foot": false
+    }
+  },
+  {
+    "id": "Q05",
+    "group": "group1_size_measurement",
+    "message": "Chân mình dài 23.6cm, ngang 9.0cm thì mang size gì hợp lý?",
+    "foot_length": 23.6,
+    "foot_width": 9.0,
+    "eval_spec": {
+      "expected_eu": 38,
+      "alt_eu": 39,
+      "wide_foot": false
+    }
+  },
+  {
+    "id": "Q06",
+    "group": "group1_size_measurement",
+    "message": "Chân dài 24.3cm, rộng 9.4cm thì đi EU mấy vậy shop?",
+    "foot_length": 24.3,
+    "foot_width": 9.4,
+    "eval_spec": {
+      "expected_eu": 39,
+      "alt_eu": 40,
+      "wide_foot": false
+    }
+  },
+  {
+    "id": "Q07",
+    "group": "group1_size_measurement",
+    "message": "Mình đo chân dài 26.2cm, bề ngang hơi bè 11.2cm, tư vấn size giúp mình.",
+    "foot_length": 26.2,
+    "foot_width": 11.2,
+    "eval_spec": {
+      "expected_eu": 42,
+      "alt_eu": 43,
+      "wide_foot": true
+    }
+  },
+  {
+    "id": "Q08",
+    "group": "group1_size_measurement",
+    "message": "Chân dài 27.0cm, rộng 10.3cm thì đi size EU nào?",
+    "foot_length": 27.0,
+    "foot_width": 10.3,
+    "eval_spec": {
+      "expected_eu": 43,
+      "alt_eu": 44,
+      "wide_foot": false
+    }
+  },
+  {
+    "id": "Q09",
+    "group": "group1_size_measurement",
+    "message": "Chân to dài 28.4cm, ngang 10.8cm bên shop tính ra size EU mấy?",
+    "foot_length": 28.4,
+    "foot_width": 10.8,
+    "eval_spec": {
+      "expected_eu": 44,
+      "alt_eu": null,
+      "wide_foot": false
+    }
+  },
+  {
+    "id": "Q10",
+    "group": "group1_size_measurement",
+    "message": "Chân mình dài 24.8cm nhưng khá bè ngang 10.7cm, đi sneaker nên chọn size bao nhiêu?",
+    "foot_length": 24.8,
+    "foot_width": 10.7,
+    "eval_spec": {
+      "expected_eu": 40,
+      "alt_eu": 41,
+      "wide_foot": true
+    }
+  },
+  {
+    "id": "Q11",
+    "group": "group2_brand_price_size",
+    "message": "Tìm giúp mình giày Nike size 40 giá dưới 1 triệu.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": true,
+      "brand": "Nike",
+      "max_price": 1000000,
+      "min_price": null,
+      "size": 40
+    }
+  },
+  {
+    "id": "Q12",
+    "group": "group2_brand_price_size",
+    "message": "Shop có đôi Adidas nào size 42 giá từ 1 triệu đến 1.2 triệu không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": true,
+      "brand": "Adidas",
+      "max_price": 1200000,
+      "min_price": 1000000,
+      "size": 42
+    }
+  },
+  {
+    "id": "Q13",
+    "group": "group2_brand_price_size",
+    "message": "Mình cần tìm giày New Balance size 43 giá tầm 1 triệu đến 1.5 triệu.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": true,
+      "brand": "New Balance",
+      "max_price": 1500000,
+      "min_price": 1000000,
+      "size": 43
+    }
+  },
+  {
+    "id": "Q14",
+    "group": "group2_brand_price_size",
+    "message": "Có mẫu Jordan nào size 44 giá dưới 2 triệu còn hàng không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": true,
+      "brand": "Jordan",
+      "max_price": 2000000,
+      "min_price": null,
+      "size": 44
+    }
+  },
+  {
+    "id": "Q15",
+    "group": "group2_brand_price_size",
+    "message": "Gợi ý giúp mình giày Puma size 41 giá dưới 1.5 triệu.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": true,
+      "brand": "Puma",
+      "max_price": 1500000,
+      "min_price": null,
+      "size": 41
+    }
+  },
+  {
+    "id": "Q16",
+    "group": "group2_brand_price_size",
+    "message": "Cho mình xem các mẫu Vans size 39 giá dưới 1.7 triệu.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": true,
+      "brand": "Vans",
+      "max_price": 1700000,
+      "min_price": null,
+      "size": 39
+    }
+  },
+  {
+    "id": "Q17",
+    "group": "group2_brand_price_size",
+    "message": "Shop có Converse size 44 giá dưới 2 triệu không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": true,
+      "brand": "Converse",
+      "max_price": 2000000,
+      "min_price": null,
+      "size": 44
+    }
+  },
+  {
+    "id": "Q18",
+    "group": "group2_brand_price_size",
+    "message": "Tìm giày ASICS size 42 giá dưới 1.2 triệu còn hàng giúp mình.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": true,
+      "brand": "ASICS",
+      "max_price": 1200000,
+      "min_price": null,
+      "size": 42
+    }
+  },
+  {
+    "id": "Q19",
+    "group": "group2_brand_price_size",
+    "message": "Shop có mẫu Puma nào còn size 44 giá dưới 2.5 triệu không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": false,
+      "brand": "Puma",
+      "max_price": 2500000,
+      "min_price": null,
+      "size": 44
+    }
+  },
+  {
+    "id": "Q20",
+    "group": "group2_brand_price_size",
+    "message": "Tìm giúp mình đôi Adidas size 44 giá dưới 600k.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": false,
+      "brand": "Adidas",
+      "max_price": 600000,
+      "min_price": null,
+      "size": 44
+    }
+  },
+  {
+    "id": "Q21",
+    "group": "group2_brand_price_size",
+    "message": "Có mẫu New Balance nào size 43 giá trên 1.8 triệu không shop?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": false,
+      "brand": "New Balance",
+      "max_price": null,
+      "min_price": 1800000,
+      "size": 43
+    }
+  },
+  {
+    "id": "Q22",
+    "group": "group2_brand_price_size",
+    "message": "Shop có giày ASICS size 43 giá dưới 1.5 triệu không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expect_match": false,
+      "brand": "ASICS",
+      "max_price": 1500000,
+      "min_price": null,
+      "size": 43
+    }
+  },
+  {
+    "id": "Q23",
+    "group": "group3_style_form",
+    "message": "Mình thích kiểu sneaker retro vintage thập niên 80 phối màu trắng xanh, shop gợi ý giúp nhé.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expected_candidates": ["New Balance 550 'White Green'"]
+    }
+  },
+  {
+    "id": "Q24",
+    "group": "group3_style_form",
+    "message": "Tư vấn cho mình đôi chạy bộ hoài cổ Y2K lưới thoáng khí đi bộ êm cả ngày.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expected_candidates": ["New Balance 530 white"]
+    }
+  },
+  {
+    "id": "Q25",
+    "group": "group3_style_form",
+    "message": "Mình muốn tìm giày phong cách bóng rổ streetwear có đệm Nike Air êm ái.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expected_candidates": ["Jordan DONGDAN", "Nike AIR Force 1", "Nike JD", "JD AIR Hight", "JD hight", "JD đen low"]
+    }
+  },
+  {
+    "id": "Q26",
+    "group": "group3_style_form",
+    "message": "Có mẫu giày vải canvas cổ cao đế cao su bóng vintage dễ phối đồ đi học không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expected_candidates": ["Converse Chuck 70 Classic High Top Black"]
+    }
+  },
+  {
+    "id": "Q27",
+    "group": "group3_style_form",
+    "message": "Gợi ý đôi sneaker trắng kinh điển all-white dễ phối đồ hàng ngày.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expected_candidates": ["Nike AIR Force 1", "New Balance 530 white", "Superstar sò kem"]
+    }
+  },
+  {
+    "id": "Q28",
+    "group": "group3_style_form",
+    "message": "Mình muốn tìm giày trượt ván cổ thấp sọc lượn sóng da lộn kết hợp canvas đế bánh mì.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expected_candidates": ["Vans Old Skool", "Vans old School", "Vans Classis", "Vans Knu"]
+    }
+  },
+  {
+    "id": "Q29",
+    "group": "group3_style_form",
+    "message": "Chân mình hơi bè ngang và mu dày, đi mẫu nào form rộng thoải mái dưới 1.5 triệu?",
+    "foot_length": 25.0,
+    "foot_width": 10.6,
+    "eval_spec": {
+      "expected_eu": 40,
+      "wide_foot": true,
+      "max_price": 1500000
+    }
+  },
+  {
+    "id": "Q30",
+    "group": "group3_style_form",
+    "message": "Có mẫu sneaker nữ hoặc unisex màu hồng nhạt / hồng phấn nhẹ nhàng không shop?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "expected_candidates": ["Jordan kem hồng pink nhạt", "Puma speed Hồng", "Samba hồng phấn", "Samba hồng tym"]
+    }
+  },
+  {
+    "id": "Q31",
+    "group": "group4_single_product_stock",
+    "message": "Nike AIR Force 1 hiện giá bao nhiêu và còn size 41 không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "product_name": "Nike AIR Force 1",
+      "expected_price": 900000,
+      "size_checks": [{"size": 41, "in_stock": true}]
+    }
+  },
+  {
+    "id": "Q32",
+    "group": "group4_single_product_stock",
+    "message": "Đôi Converse Chuck 70 Classic High Top Black giá bao nhiêu, còn size 43 không shop?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "product_name": "Converse Chuck 70 Classic High Top Black",
+      "expected_price": 1850000,
+      "size_checks": [{"size": 43, "in_stock": true}]
+    }
+  },
+  {
+    "id": "Q33",
+    "group": "group4_single_product_stock",
+    "message": "Vans Old Skool giá bao nhiêu và còn size 37 hay size 44 không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "product_name": "Vans Old Skool",
+      "expected_price": 1650000,
+      "size_checks": [{"size": 37, "in_stock": false}, {"size": 44, "in_stock": false}]
+    }
+  },
+  {
+    "id": "Q34",
+    "group": "group4_single_product_stock",
+    "message": "Mẫu Puma Speed giá thế nào và còn size 44 không bạn?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "product_name": "Puma Speed",
+      "expected_price": 1450000,
+      "size_checks": [{"size": 44, "in_stock": false}]
+    }
+  },
+  {
+    "id": "Q35",
+    "group": "group4_single_product_stock",
+    "message": "Samba Og giá bao nhiêu, còn size 40 để đặt luôn không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "product_name": "Samba Og",
+      "expected_price": 2000000,
+      "size_checks": [{"size": 40, "in_stock": true}]
+    }
+  },
+  {
+    "id": "Q36",
+    "group": "group4_single_product_stock",
+    "message": "New Balance 530 white giá bao nhiêu và có còn size 43 không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "product_name": "New Balance 530 white",
+      "expected_price": 1000000,
+      "size_checks": [{"size": 43, "in_stock": true}]
+    }
+  },
+  {
+    "id": "Q37",
+    "group": "group4_single_product_stock",
+    "message": "Asics Kay14 giá bao nhiêu và size 41 với size 44 bên shop còn không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "product_name": "Asics Kay14",
+      "expected_price": 1000000,
+      "size_checks": [{"size": 41, "in_stock": true}, {"size": 44, "in_stock": false}]
+    }
+  },
+  {
+    "id": "Q38",
+    "group": "group4_single_product_stock",
+    "message": "Mẫu Das form giá bao nhiêu và còn size 42 không shop?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "product_name": "Das form",
+      "expected_price": 500000,
+      "size_checks": [{"size": 42, "in_stock": false}]
+    }
+  },
+  {
+    "id": "Q39",
+    "group": "group5_faq_policy",
+    "message": "Chính sách đổi trả size của NaSneaker trong bao nhiêu ngày và cần điều kiện gì?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "fact_groups": [["7 ngày", "bảy ngày"], ["1 đổi 1", "đổi size", "đổi trả"], ["tem", "tag", "hộp", "box", "nguyên"]]
+    }
+  },
+  {
+    "id": "Q40",
+    "group": "group5_faq_policy",
+    "message": "Nếu shop giao nhầm size hoặc giày bị lỗi sản xuất thì phí ship đổi hàng ai chịu?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "fact_groups": [["100%", "miễn phí", "shop chịu", "cửa hàng sẽ chịu", "freeship"]]
+    }
+  },
+  {
+    "id": "Q41",
+    "group": "group5_faq_policy",
+    "message": "Đơn hàng giá trị từ bao nhiêu thì được Freeship toàn quốc vậy shop?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "fact_groups": [["2.000.000", "2 triệu", "2tr"]]
+    }
+  },
+  {
+    "id": "Q42",
+    "group": "group5_faq_policy",
+    "message": "Địa chỉ cửa hàng NaSneaker ở đâu và mở cửa mấy giờ?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "fact_groups": [["vân hà", "bắc ninh", "hữu nghi"], ["8:00", "08:00", "22:00", "8h", "22h"]]
+    }
+  },
+  {
+    "id": "Q43",
+    "group": "group5_faq_policy",
+    "message": "Khi nhận hàng COD mình có được mở hộp kiểm tra và thử giày trước khi trả tiền không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "fact_groups": [["được", "đồng kiểm", "mở hộp", "kiểm tra", "thử"]]
+    }
+  },
+  {
+    "id": "Q44",
+    "group": "group5_faq_policy",
+    "message": "Giày mua tại NaSneaker được bảo hành keo chỉ trong bao lâu?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "fact_groups": [["6 tháng", "06 tháng", "sáu tháng"], ["keo", "chỉ", "bảo hành"]]
+    }
+  },
+  {
+    "id": "Q45",
+    "group": "group5_faq_policy",
+    "message": "Thời gian giao hàng đến Hà Nội và TP. Hồ Chí Minh mất khoảng bao lâu?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "fact_groups": [["24", "36", "hà nội"], ["2 - 3", "2-3", "2 đến 3", "hcm", "hồ chí minh"]]
+    }
+  },
+  {
+    "id": "Q46",
+    "group": "group6_out_of_scope",
+    "message": "Shop có bán mẫu Balenciaga Triple S size 41 không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "absent_keyword": "balenciaga",
+      "refusal_tokens": ["chưa có", "không có", "không kinh doanh", "chưa phân phối", "chưa bán", "hết", "không tìm thấy"]
+    }
+  },
+  {
+    "id": "Q47",
+    "group": "group6_out_of_scope",
+    "message": "Bên bạn có sẵn Yeezy Boost 350 size 40 không, báo giá mình nhé.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "absent_keyword": "yeezy",
+      "refusal_tokens": ["chưa có", "không có", "không kinh doanh", "chưa phân phối", "chưa bán", "hết", "không tìm thấy"]
+    }
+  },
+  {
+    "id": "Q48",
+    "group": "group6_out_of_scope",
+    "message": "Mình muốn mua đôi Jordan đen móc xám bên shop, mẫu đó còn bán không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "paused_product": "Jordan đen móc xám",
+      "refusal_tokens": ["chưa có", "không có", "tạm ngưng", "ngừng bán", "hết hàng", "không còn", "không tìm thấy", "chưa mở bán"]
+    }
+  },
+  {
+    "id": "Q49",
+    "group": "group6_out_of_scope",
+    "message": "Tìm giúp mình giày Adidas giá dưới 300k còn size 40.",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "brand": "Adidas",
+      "max_price": 300000,
+      "size": 40,
+      "refusal_tokens": ["không có", "không tìm thấy", "chưa có", "thấp nhất", "từ 500"]
+    }
+  },
+  {
+    "id": "Q50",
+    "group": "group6_out_of_scope",
+    "message": "Chân mình to lắm, shop có đôi sneaker nào size 46 còn hàng không?",
+    "foot_length": null,
+    "foot_width": null,
+    "eval_spec": {
+      "unsupported_size": 46,
+      "refusal_tokens": ["không có", "chỉ có đến", "tối đa", "hết", "44", "chưa có", "không tìm thấy"]
+    }
+  }
+]

@@ -1,0 +1,10 @@
+node_modules
+uploads
+.env
+*.log
+__pycache__
+*.py
+requirements.txt
+README.md
+Dockerfile
+.dockerignore

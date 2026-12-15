@@ -1,0 +1,90 @@
+# NaSneaker - chạy toàn bộ stack bằng Docker (dải port 9400-9410)
+#   9400 api    - Express backend
+#   9401 admin  - Admin dashboard (/admin/)
+#   9402 web    - Storefront
+#   9403 mongo  - MongoDB (chỉ bind 127.0.0.1, dùng để debug)
+#   9404 foot   - Dịch vụ đo bàn chân YOLOv8 (chỉ bind 127.0.0.1, API gọi qua mạng nội bộ)
+name: nasneaker
+
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: nasneaker-mongo
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${MONGO_PORT:-9403}:27017"
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+
+  foot:
+    build: ./apps/foot
+    container_name: nasneaker-foot
+    restart: unless-stopped
+    mem_limit: 1g
+    memswap_limit: 1g   # không cho swap: tránh lần đo đầu bị chậm 10s+ do nạp lại từ swap
+    ports:
+      - "127.0.0.1:${FOOT_PORT:-9404}:9404"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:9404/health', timeout=4).status==200 else 1)"]
+      interval: 20s
+      timeout: 6s
+      retries: 5
+      start_period: 40s
+
+  api:
+    build: ./apps/api
+    container_name: nasneaker-api
+    restart: unless-stopped
+    depends_on:
+      mongo:
+        condition: service_healthy
+    env_file:
+      - path: ./apps/api/.env
+        required: false
+    environment:
+      PORT: "9400"
+      FOOT_SERVICE_URL: http://foot:9404
+    ports:
+      - "${API_PORT:-9400}:9400"
+    volumes:
+      - uploads:/app/uploads
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:9400/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  admin:
+    build: ./apps/admin
+    container_name: nasneaker-admin
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "${ADMIN_PORT:-9401}:9401"
+    volumes:
+      - ./docker/nginx-admin.conf:/etc/nginx/conf.d/default.conf:ro
+
+  web:
+    build: ./apps/web
+    container_name: nasneaker-web
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "${WEB_PORT:-9402}:9402"
+    volumes:
+      - ./docker/nginx-web.conf:/etc/nginx/conf.d/default.conf:ro
+
+volumes:
+  mongo-data:
+  uploads:
